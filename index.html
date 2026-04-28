@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Alarm App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⏰ Alarm App</h1>
+        <div class="input-section">
+            <div class="time-input">
+                <input type="number" id="hours" min="0" max="23" placeholder="HH">
+                <span>:</span>
+                <input type="number" id="minutes" min="0" max="59" placeholder="MM">
+            </div>
+            <button id="setBtn">Set Alarm</button>
+        </div>
+        <div class="alarms-section">
+            <h2>Alarms</h2>
+            <ul id="alarmList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
